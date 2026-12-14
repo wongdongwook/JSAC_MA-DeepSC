@@ -1,0 +1,727 @@
+{
+  "signature": {
+    "config": {
+      "version": "padc-direct-mascn-v1",
+      "steps": 40000,
+      "batch": 16,
+      "eval_batch": 16,
+      "chunk": 4096,
+      "warmup_steps": 3000,
+      "warmup_batch": 2048,
+      "cal_n": 32,
+      "val_per_group": 8,
+      "seed": 20261208,
+      "encoder_lr": 7e-06,
+      "decoder_lr": 1.5e-05,
+      "codebook_lr": 3e-05,
+      "neural_lr": 1e-05,
+      "warmup_lr": 0.0005,
+      "power_weight": 0.05,
+      "bit_weight": 0.001,
+      "edit_weight": 1.0,
+      "edit_every": 4,
+      "tau_start": 0.45,
+      "tau_end": 0.09,
+      "high_psnr_tol": 0.5,
+      "edit_tol": 5.0,
+      "gpu_cache": true,
+      "source_code": "/home1/irteam/sclee/JSAC/CelebA_ReconstructionFirst_H200",
+      "source_run": "/home1/irteam/sclee/JSAC/runs/celeba_h200_reconstruction_first_v1",
+      "phy_code": "/home1/irteam/sclee/JSAC/MADeepSC_Sionna_H200",
+      "phy_run": "/home1/irteam/sclee/JSAC/runs/celeba_sionna_transfer_v1",
+      "code_sha": "fedc6afd8d2ad5cf1b2d430dfe1b4bade3794357be6b52e48d7aae2ede07ac16",
+      "source_hashes": {
+        "source_run/01_rec_seed1/final.pt": "41e6979d2c07a2cfd20b61e50d44a3100d2e5dfa39d8f14de44224b90b792443",
+        "source_run/classifiers/evaluator/best.pt": "9287803936660b6be9af45e459ef22f976ea7260761c209a1e40b1c9a29151d8",
+        "source_run/cache/READY.json": "c6f696585b784a01d34ebc460d894fe1e3cd35b972c3859da56db670534bc83e",
+        "phy_run/digital_phy/m4/final.pt": "c715860f8e8d0513f630fd0694d4e4ee7811ac859fee2ebe34667ff24cd4bf42",
+        "phy_run/digital_phy/m6/final.pt": "afcdf49eb70b47e83603f9bfe8d3860868725af14bf086d1fa228bcd58c21df9",
+        "source_code/accuracy_eval.py": "e1047268602d81bd367b8080842a04a0d764db843a2d976b6666d63a3d0188f7",
+        "source_code/full_repro.py": "3edcacccb80dee3bf871d62b73fc1588433efb0f88a076c7fd4e917468cfd6cd",
+        "source_code/launch_reconstruction.py": "cdf0b8c21b566e8a62ef19c984cdd1ede8e61f924954b9eff76d57c68b53831b",
+        "source_code/madeepsc.py": "647fe710370082e4e3666542af5bf33dd8676b000ba675d006b54ac0ab3f77e8",
+        "source_code/orig_digit_cycle.py": "c6b97eafa1b0032faa0c8797e99ed8aa249ecd9b3f3741f801ee12d3dec25dac",
+        "source_code/orig_digit_mdan.py": "98f3246b1d01ad94318f7c8dfa996277ed114e630c28ec7b927689ebb9c10136",
+        "source_code/orig_face_cycle.py": "d4fd20a0f938669bcca29e60800cdb0644fa83d5635d1039c419e8b5a5eed13b",
+        "source_code/orig_face_mascn.py": "273fb77de6b242526c11c7aa2b2f701f580d5e8e5415bdc26de785bfac2d301f",
+        "source_code/orig_face_mdan.py": "609fd043455bf2d88b069359d223f2ea21af8f3bd4863ad0267b94d0af0f7345",
+        "source_code/orig_jsccv.py": "293d06dc99ce535aba9162d74e2b6d9058294027b1aa58191afb462e5a47c686",
+        "source_code/rf_data.py": "1029c4908bffc392dbc4bdf6d93ef1b8ec9f6825d645704fcc7fde0dd88be11f",
+        "source_code/rf_eval.py": "b9565b7c7220ee2edb6ddeaa2b94c966251f0747cd8662d95733d848ef2df79b",
+        "source_code/rf_models.py": "9bc5a78dd5c2670e1cc4b638bfd2d7702687fda5e2c3236f47ec45238efb0e27",
+        "source_code/rf_report.py": "f19b8407fb04ba74b3619c22ae1dfd025231e720674211e98d2fe5724136c027",
+        "source_code/rf_train.py": "21af26bb8f6f5abbb0d4ec0ddd4f9111e06842f4a2fe599caf9a66898daf197d",
+        "source_code/test_eval_only.py": "a446890b199fad72efabfc7eb79a69f3c7053497603795d17d5c17172d118028",
+        "source_code/test_smoke.py": "e5cc9458977cfe3d854c38233827799478f3a63b5b864b2a24ff4777dc50d892",
+        "phy_code/adapt.py": "366f0f8001fcec5c773821f3b28821b15bd103cb5f6cfe1105040f81900521cc",
+        "phy_code/common.py": "c1020850d31181cb98ff56001c49c1bd6aa92f942ec6ba839e35552f7d0d1987",
+        "phy_code/digital.py": "8ac045797503ecb1bbb0839607f14e745a9b925e879adf5cbe246acf5020ba80",
+        "phy_code/digital_image.py": "78a539464127079921a0cfda477d61df2a5832f96d815e467d996873991fb20b",
+        "phy_code/launch.py": "0e7986ce14fd597d37861132b71c04edac48b758399b164da42d6c16656b1be7",
+        "phy_code/phy_channels.py": "b39037b82683c57ff8df3750237428b0dc88ec1c0579cf3fbb2ad7957a64b88c",
+        "phy_code/preflight.py": "eb26e80b32856d751a28ebd3855166b4eb5e69ef5952ef8b11ab47dc66df9e9a",
+        "phy_code/report.py": "134610485a61407a454b979b670e0d208be4830a118b10567ff2b20d938404a1",
+        "phy_code/test_local.py": "76c156c2921328b861061f2db7e5d9a8331164c98ebb1725b84f1477d04ab562",
+        "source_run/config.json": "a8abd6245cd224b52fa404a52597b7b27b943debbf00ca4e5ef3de5607e74b6c",
+        "phy_run/config.json": "092a59a6ebbffd5e65c4f65bc2cb28e571ee16b8aada8f903651771a00af9500",
+        "phy_run/digital_phy/m4/COMPLETE.json": "9be1ddac11929097a1dab10d1347da328442bb2b2037de993cf028592e15886c",
+        "phy_run/digital_phy/m6/COMPLETE.json": "04fcd05c4fb9c8d14f4bc38d088e74218dfde7227ac8c0aec563fc7482566521"
+      }
+    },
+    "job": "q64_neural",
+    "sionna": "2.2.0",
+    "source_g": 280000
+  },
+  "ids": [
+    6,
+    11,
+    23,
+    27,
+    29,
+    32,
+    34,
+    40,
+    49,
+    71,
+    80,
+    81,
+    86,
+    87,
+    93,
+    106,
+    112,
+    118,
+    120,
+    129,
+    135,
+    141,
+    143,
+    144,
+    154,
+    178,
+    187,
+    193,
+    194,
+    209,
+    219,
+    223,
+    225,
+    226,
+    247,
+    258,
+    260,
+    289,
+    309,
+    316,
+    319,
+    321,
+    326,
+    340,
+    343,
+    356,
+    377,
+    390,
+    404,
+    424,
+    437,
+    442,
+    447,
+    455,
+    461,
+    475,
+    479,
+    483,
+    486,
+    492,
+    504,
+    505,
+    510,
+    513,
+    524,
+    533,
+    534,
+    536,
+    549,
+    556,
+    560,
+    562,
+    567,
+    577,
+    583,
+    597,
+    598,
+    632,
+    639,
+    642,
+    644,
+    655,
+    662,
+    671,
+    684,
+    685,
+    686,
+    688,
+    697,
+    707,
+    719,
+    731,
+    734,
+    743,
+    747,
+    759,
+    764,
+    769,
+    773,
+    775,
+    795,
+    799,
+    825,
+    827,
+    829,
+    833,
+    836,
+    843,
+    855,
+    858,
+    871,
+    875,
+    900,
+    905,
+    909,
+    911,
+    922,
+    925,
+    936,
+    941,
+    951,
+    963,
+    964,
+    965,
+    974,
+    977,
+    979,
+    983,
+    985,
+    998,
+    1024,
+    1038,
+    1042,
+    1044,
+    1058,
+    1064,
+    1066,
+    1083,
+    1094,
+    1095,
+    1105,
+    1107,
+    1109,
+    1111,
+    1116,
+    1123,
+    1126,
+    1129,
+    1130,
+    1155,
+    1157,
+    1162,
+    1164,
+    1176,
+    1197,
+    1210,
+    1213,
+    1215,
+    1217,
+    1222,
+    1226,
+    1228,
+    1234,
+    1243,
+    1255,
+    1285,
+    1305,
+    1306,
+    1308,
+    1309,
+    1314,
+    1315,
+    1329,
+    1331,
+    1340,
+    1341,
+    1342,
+    1346,
+    1348,
+    1354,
+    1369,
+    1396,
+    1397,
+    1399,
+    1404,
+    1415,
+    1419,
+    1427,
+    1429,
+    1458,
+    1469,
+    1485,
+    1506,
+    1518,
+    1522,
+    1525,
+    1528,
+    1529,
+    1536,
+    1542,
+    1543,
+    1548,
+    1556,
+    1584,
+    1594,
+    1601,
+    1606,
+    1627,
+    1638,
+    1644,
+    1684,
+    1691,
+    1692,
+    1697,
+    1703,
+    1707,
+    1721,
+    1729,
+    1731,
+    1744,
+    1747,
+    1752,
+    1765,
+    1776,
+    1778,
+    1779,
+    1780,
+    1783,
+    1784,
+    1792,
+    1798,
+    1799,
+    1800,
+    1801,
+    1806,
+    1809,
+    1814,
+    1826,
+    1831,
+    1836,
+    1839,
+    1850,
+    1851,
+    1852,
+    1865,
+    1876,
+    1882,
+    1925,
+    1929,
+    1932,
+    1946,
+    1950,
+    1961,
+    1975,
+    1976,
+    1999
+  ],
+  "repeats": 1,
+  "conditions": [
+    [
+      1,
+      -6.0
+    ],
+    [
+      1,
+      -3.0
+    ],
+    [
+      1,
+      0.0
+    ],
+    [
+      1,
+      3.0
+    ],
+    [
+      1,
+      6.0
+    ],
+    [
+      1,
+      10.0
+    ],
+    [
+      1,
+      18.0
+    ],
+    [
+      1,
+      27.0
+    ],
+    [
+      2,
+      -6.0
+    ],
+    [
+      2,
+      -3.0
+    ],
+    [
+      2,
+      0.0
+    ],
+    [
+      2,
+      3.0
+    ],
+    [
+      2,
+      6.0
+    ],
+    [
+      2,
+      10.0
+    ],
+    [
+      2,
+      18.0
+    ],
+    [
+      2,
+      27.0
+    ],
+    [
+      4,
+      -6.0
+    ],
+    [
+      4,
+      -3.0
+    ],
+    [
+      4,
+      0.0
+    ],
+    [
+      4,
+      3.0
+    ],
+    [
+      4,
+      6.0
+    ],
+    [
+      4,
+      10.0
+    ],
+    [
+      4,
+      18.0
+    ],
+    [
+      4,
+      27.0
+    ],
+    [
+      8,
+      -6.0
+    ],
+    [
+      8,
+      -3.0
+    ],
+    [
+      8,
+      0.0
+    ],
+    [
+      8,
+      3.0
+    ],
+    [
+      8,
+      6.0
+    ],
+    [
+      8,
+      10.0
+    ],
+    [
+      8,
+      18.0
+    ],
+    [
+      8,
+      27.0
+    ],
+    [
+      16,
+      -6.0
+    ],
+    [
+      16,
+      -3.0
+    ],
+    [
+      16,
+      0.0
+    ],
+    [
+      16,
+      3.0
+    ],
+    [
+      16,
+      6.0
+    ],
+    [
+      16,
+      10.0
+    ],
+    [
+      16,
+      18.0
+    ],
+    [
+      16,
+      27.0
+    ],
+    [
+      24,
+      -6.0
+    ],
+    [
+      24,
+      -3.0
+    ],
+    [
+      24,
+      0.0
+    ],
+    [
+      24,
+      3.0
+    ],
+    [
+      24,
+      6.0
+    ],
+    [
+      24,
+      10.0
+    ],
+    [
+      24,
+      18.0
+    ],
+    [
+      24,
+      27.0
+    ],
+    [
+      36,
+      -6.0
+    ],
+    [
+      36,
+      -3.0
+    ],
+    [
+      36,
+      0.0
+    ],
+    [
+      36,
+      3.0
+    ],
+    [
+      36,
+      6.0
+    ],
+    [
+      36,
+      10.0
+    ],
+    [
+      36,
+      18.0
+    ],
+    [
+      36,
+      27.0
+    ],
+    [
+      48,
+      -6.0
+    ],
+    [
+      48,
+      -3.0
+    ],
+    [
+      48,
+      0.0
+    ],
+    [
+      48,
+      3.0
+    ],
+    [
+      48,
+      6.0
+    ],
+    [
+      48,
+      10.0
+    ],
+    [
+      48,
+      18.0
+    ],
+    [
+      48,
+      27.0
+    ],
+    [
+      64,
+      -6.0
+    ],
+    [
+      64,
+      -3.0
+    ],
+    [
+      64,
+      0.0
+    ],
+    [
+      64,
+      3.0
+    ],
+    [
+      64,
+      6.0
+    ],
+    [
+      64,
+      10.0
+    ],
+    [
+      64,
+      18.0
+    ],
+    [
+      64,
+      27.0
+    ],
+    [
+      96,
+      -6.0
+    ],
+    [
+      96,
+      -3.0
+    ],
+    [
+      96,
+      0.0
+    ],
+    [
+      96,
+      3.0
+    ],
+    [
+      96,
+      6.0
+    ],
+    [
+      96,
+      10.0
+    ],
+    [
+      96,
+      18.0
+    ],
+    [
+      96,
+      27.0
+    ],
+    [
+      132,
+      -6.0
+    ],
+    [
+      132,
+      -3.0
+    ],
+    [
+      132,
+      0.0
+    ],
+    [
+      132,
+      3.0
+    ],
+    [
+      132,
+      6.0
+    ],
+    [
+      132,
+      10.0
+    ],
+    [
+      132,
+      18.0
+    ],
+    [
+      132,
+      27.0
+    ],
+    [
+      172,
+      -6.0
+    ],
+    [
+      172,
+      -3.0
+    ],
+    [
+      172,
+      0.0
+    ],
+    [
+      172,
+      3.0
+    ],
+    [
+      172,
+      6.0
+    ],
+    [
+      172,
+      10.0
+    ],
+    [
+      172,
+      18.0
+    ],
+    [
+      172,
+      27.0
+    ]
+  ],
+  "checkpoint": "selected",
+  "checkpoint_sha": "fa0bf4324bac32b3d3241209a790d2b817d5ac05aa1db35a4704ca2154c2c552",
+  "step": 10000,
+  "modes": [
+    "joint",
+    "cross_app"
+  ]
+}

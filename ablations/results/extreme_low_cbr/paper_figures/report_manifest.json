@@ -1,0 +1,13 @@
+{
+  "comparison": "New separation baseline, not original paper fixed-domain pretrained DeepJSCC-V. Native no-DA reconstruction is scored against requested attributes as control. Fixed-rate paper numerical comparisons need matched physical rate and channel.",
+  "complete": true,
+  "missing": [],
+  "noise_convention": "repo",
+  "profile": "full",
+  "rate_definition": "complex uses / (3*128*128), one 16x16 plane =128 complex uses, no side-information overhead",
+  "statistics": "noise repeats averaged per independent training seed; plotted bands +/- one sample SD across seeds, baseline single seed no SD; no significance claim",
+  "strategies": [
+    "03_no_task",
+    "06_frozen_curriculum"
+  ]
+}

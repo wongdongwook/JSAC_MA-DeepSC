@@ -21,6 +21,31 @@ Both components support **multi-domain settings in a unified and scalable manner
 4-digit Datasets
 https://drive.google.com/drive/folders/1joqfCtRxitmrTZao49smzVnLT_6FSNRQ?usp=sharing
 
+---
+
+## Reproduction and Extended Experiments
+
+In addition to the original implementation, this repository provides reproduction codes and extended experiments for multidomain adaptive semantic communications.
+
+| Experiment | Description |
+|---|---|
+| [Four Digits](./four_digits) | Fixed-CR MASCN reproduction and baseline comparisons |
+| [CelebA](./celeba) | MASCN reproduction and improved training strategies |
+| [Sionna – Four Digits](./sionna_four_digits) | Finite-alphabet semantic communications with constellation sizes from 4 to 256 |
+| [Sionna – CelebA](./sionna_celeba) | Finite-alphabet semantic communications with constellation sizes from 16 to 256 |
+| [Ablation Studies](./ablations) | Additional experiments on training objectives, variable compression ratios, and physical-layer configurations |
+
+## Sionna-based Extensions
+
+We extend MA-DeepSC using [Sionna](https://github.com/NVlabs/sionna), an open-source library for communication system simulations.
+
+Inspired by the [Sionna End-to-End Autoencoder tutorial](https://nvlabs.github.io/sionna/phy/tutorials/notebooks/Autoencoder.html), these extensions investigate finite-alphabet semantic communications with learnable constellations, neural demappers, and APP-based soft demapping.
+
+The Sionna-based experiments are post-publication extensions of the original work.
+
+## Pretrained Models
+
+Pretrained model weights will be released through Hugging Face, together with model configurations and evaluation instructions.
 
 ---
 

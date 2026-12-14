@@ -1,0 +1,8 @@
+# Keep the existing working CUDA torch/torchvision versions on H200.
+torch
+torchvision
+numpy
+pandas
+matplotlib
+Pillow
+lpips

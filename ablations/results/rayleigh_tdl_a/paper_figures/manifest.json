@@ -1,0 +1,20 @@
+{
+  "live": false,
+  "complete_test_jobs": [
+    "flat_05_original_joint",
+    "flat_01_rec_seed1",
+    "flat_03_late_task_seed1",
+    "tdl_05_original_joint",
+    "tdl_01_rec_seed1",
+    "tdl_03_late_task_seed1"
+  ],
+  "expected_jobs": [
+    "flat_05_original_joint",
+    "flat_01_rec_seed1",
+    "flat_03_late_task_seed1",
+    "tdl_05_original_joint",
+    "tdl_01_rec_seed1",
+    "tdl_03_late_task_seed1"
+  ],
+  "note": "Live latest validation checkpoints can have unequal adaptation budgets; final selected on validation. Channels plotted separately. Missing jobs are not fabricated."
+}

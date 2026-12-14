@@ -1,0 +1,29 @@
+{
+  "version": "uncoded-cliff-v1",
+  "policy": "fixed2",
+  "batch": 16,
+  "eval_batch": 16,
+  "symbol_chunk": 1024,
+  "max_steps": 3000,
+  "val_per_group": 16,
+  "val_repeats": 1,
+  "lr": 1e-05,
+  "edit_distill": 2.0,
+  "min_gain": 0.02,
+  "patience": 2,
+  "seed": 20261208,
+  "gpu_cache": true,
+  "source_code": "/home1/irteam/sclee/JSAC/CelebA_ReconstructionFirst_H200",
+  "source_run": "/home1/irteam/sclee/JSAC/runs/celeba_h200_reconstruction_first_v1",
+  "phy_code": "/home1/irteam/sclee/JSAC/MADeepSC_Sionna_H200",
+  "phy_run": "/home1/irteam/sclee/JSAC/runs/celeba_sionna_transfer_v1",
+  "bridge_code_sha": "b24cbc9c7d4e4b787c151eb23823dc4ff716b7fbb446ad40d3479c79cc693eb7",
+  "source_hashes": {
+    "/home1/irteam/sclee/JSAC/runs/celeba_h200_reconstruction_first_v1/05_original_joint/final.pt": "45c8228aa53a9200ee3bebf28e9f28a9fd05b5ab4b1ebbe06e39618463f35a11",
+    "/home1/irteam/sclee/JSAC/runs/celeba_h200_reconstruction_first_v1/01_rec_seed1/final.pt": "41e6979d2c07a2cfd20b61e50d44a3100d2e5dfa39d8f14de44224b90b792443",
+    "/home1/irteam/sclee/JSAC/runs/celeba_h200_reconstruction_first_v1/03_late_task_seed1/final.pt": "92f852cfa0e3ea3fa836c07d9ffc6b394ac87bfd52af46bb7b65d27edb2b1b67",
+    "/home1/irteam/sclee/JSAC/runs/celeba_h200_reconstruction_first_v1/classifiers/evaluator/best.pt": "9287803936660b6be9af45e459ef22f976ea7260761c209a1e40b1c9a29151d8",
+    "/home1/irteam/sclee/JSAC/runs/celeba_h200_reconstruction_first_v1/cache/READY.json": "c6f696585b784a01d34ebc460d894fe1e3cd35b972c3859da56db670534bc83e",
+    "/home1/irteam/sclee/JSAC/runs/celeba_sionna_transfer_v1/digital_phy/m2/final.pt": "f13fba146e33b76f5a26146bbc92b5654a32a7a1d478bdd1cfa829bd4e421077"
+  }
+}

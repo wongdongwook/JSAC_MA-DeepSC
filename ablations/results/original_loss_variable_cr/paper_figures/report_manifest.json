@@ -1,0 +1,10 @@
+{
+  "evaluation_rows": 810000,
+  "evaluation_cells": 27,
+  "test_n": 2000,
+  "noise_repeats": 3,
+  "balanced_source_n": 1960,
+  "generator_sha256": "3561f9562c1aacd65055872455257af3a0d2b28c344a9e6bb9f7ecd61187c672",
+  "classifier_sha256": "9e05862ffb9470a7ec8798372ec845e56e8ae9e4bc223a4a2ce845fe570628a5",
+  "protocol": "final checkpoint; no test-based model selection"
+}

@@ -1,0 +1,29 @@
+{
+  "epochs": 20,
+  "classifier_epochs": 15,
+  "eval_batch": 16,
+  "classifier_batch": 64,
+  "workers": 8,
+  "repeats": 3,
+  "checkpoint_every": 1000,
+  "monitor_every": 5000,
+  "seed": 2026,
+  "version": "celeba-variable-paper-v1",
+  "code_sha": "8c55333ad2f6d1f50b56cc560e32a31ff6b83e0a81edcb16348cc74bb1fb0baa",
+  "data": "/home1/irteam/sclee/JSAC/datasets/CelebA",
+  "batch": 16,
+  "width": 64,
+  "blocks": 3,
+  "tf32": true,
+  "private_images": true,
+  "eval_snrs": [
+    3,
+    10,
+    18
+  ],
+  "pilot": false,
+  "snr_convention": "physical Es/N0; real coordinate power 1; complex Es=2",
+  "rate_policy": "scalar batchwise uniform CR in [0.1,1], round(CR*49152) active complex symbols",
+  "loss": "paper Eqs 14-15, WGAN-GP 10, domain 1, cycle 10, pragmatic 1; pragmatic real D, target G",
+  "source_commit": "f68a443cfe0d892586a4f71d36ad15a535b020d9"
+}

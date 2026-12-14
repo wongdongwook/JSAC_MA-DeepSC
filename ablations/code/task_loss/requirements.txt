@@ -1,0 +1,8 @@
+# Keep the server's existing CUDA-compatible torch/torchvision. Do not replace them.
+numpy
+pandas
+matplotlib
+Pillow
+tqdm
+# Optional if --lpips is requested; needs official pretrained AlexNet weights.
+lpips

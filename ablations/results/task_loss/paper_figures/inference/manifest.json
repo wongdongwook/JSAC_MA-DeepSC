@@ -1,0 +1,76 @@
+{
+  "checkpoint_files": [
+    {
+      "arm": 1,
+      "path": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/01_original_joint/latest.pt",
+      "step": 15000,
+      "size": 645715787,
+      "mtime_ns": 1796068826000000000
+    },
+    {
+      "arm": 2,
+      "path": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/02_very_weak_joint/latest.pt",
+      "step": 15000,
+      "size": 645715787,
+      "mtime_ns": 1796068828000000000
+    },
+    {
+      "arm": 3,
+      "path": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/03_no_task/latest.pt",
+      "step": 15000,
+      "size": 645386059,
+      "mtime_ns": 1796068816000000000
+    },
+    {
+      "arm": 4,
+      "path": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/04_weak_domain_no_task/latest.pt",
+      "step": 15000,
+      "size": 645386123,
+      "mtime_ns": 1796068818000000000
+    },
+    {
+      "arm": 5,
+      "path": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/05_frozen_constant/latest.pt",
+      "step": 15000,
+      "size": 645387275,
+      "mtime_ns": 1796068857000000000
+    },
+    {
+      "arm": 6,
+      "path": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/06_frozen_curriculum/latest.pt",
+      "step": 15000,
+      "size": 645387275,
+      "mtime_ns": 1796068845000000000
+    },
+    {
+      "arm": 7,
+      "path": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/07_joint_curriculum/latest.pt",
+      "step": 15000,
+      "size": 645715787,
+      "mtime_ns": 1796068823000000000
+    }
+  ],
+  "validation": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/shared_validation.pt",
+  "evaluator": "/home1/irteam/sclee/JSAC/MADeepSC_H100_7Ablations/runs/celeba_h200_bs64/classifiers/evaluator/best.pt",
+  "samples": 84,
+  "sample_indices_for_grids": [
+    0,
+    1,
+    2
+  ],
+  "cr": 0.7,
+  "snrs": [
+    3.0,
+    10.0,
+    18.0
+  ],
+  "repeats": 3,
+  "norm": "input_stats",
+  "noise_mode": "repo_iid",
+  "classifier_input": "raw",
+  "val_range": "m11",
+  "seed": 7310,
+  "batch": 32,
+  "adapter": null,
+  "note": "Fixed validation (used for training monitoring), not an untouched final test. Same IDs across arms and conditions; repeats are AWGN draws, not independent training seeds. No CR sweep."
+}

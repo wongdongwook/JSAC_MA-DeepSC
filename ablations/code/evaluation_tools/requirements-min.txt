@@ -1,0 +1,9 @@
+# Use the working H200 PyTorch/Sionna environment; do not blindly pip-install GPU stack.
+# Original Direct requires exact previously used Sionna / Torch from parent config and preflight.
+numpy
+pandas
+matplotlib
+Pillow
+lpips==0.1.4
+tqdm
+scipy
