@@ -1,0 +1,25 @@
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Training artifacts
+checkpoints/
+weights/
+weights_release/
+logs/
+cache/
+
+# Datasets and archives
+datasets/
+*.zip
+
+# Python environment
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+

@@ -1,0 +1,89 @@
+experiment,checkpoint,cr,grid,snr_convention,paper_condition,method,symbols,snr_db,source,source_index,target,target_index,protocol,paper_primary,n_images,n_draws,noise_repeats,accuracy_pct,psnr_db,ssim,lpips,mse,tx_energy,zero_prefix_fraction,payload_ber,n_label_bits,d_domain_accuracy_pct,d_label_accuracy_pct,actual_cbr
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNIST,0,MNIST,0,requested_domain,True,1860,5580,3,99.15770888328552,,,,,,,,0,100.0,99.05017921146954,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNIST,0,Identity,-1,identity,True,1860,5580,3,99.15770888328552,24.996112823486328,0.9473448991775513,0.007670272141695023,0.0034945060033351183,,,,0,100.0,99.05017921146954,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNIST,0,MNISTM,1,requested_domain,True,1860,5580,3,98.72759580612183,,,,,,,,0,99.39068100358423,98.584229390681,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNIST,0,SYN,2,requested_domain,True,1860,5580,3,86.25447750091553,,,,,,,,0,100.0,96.59498207885305,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNIST,0,USPS,3,requested_domain,True,1860,5580,3,90.50179123878479,,,,,,,,0,99.40860215053763,97.09677419354838,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNISTM,1,MNIST,0,requested_domain,True,1860,5580,3,86.45161390304565,,,,,,,,0,99.85663082437276,88.04659498207886,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNISTM,1,MNISTM,1,requested_domain,True,1860,5580,3,86.7025077342987,,,,,,,,0,98.9605734767025,87.90322580645162,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNISTM,1,Identity,-1,identity,True,1860,5580,3,86.7025077342987,15.462363243103027,0.4825093746185303,0.17622439563274384,0.041311632841825485,,,,0,98.9605734767025,87.90322580645162,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNISTM,1,SYN,2,requested_domain,True,1860,5580,3,63.4050190448761,,,,,,,,0,99.53405017921148,83.87096774193549,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,MNISTM,1,USPS,3,requested_domain,True,1860,5580,3,58.04659724235535,,,,,,,,0,94.49820788530467,77.34767025089606,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,SYN,2,MNIST,0,requested_domain,True,1860,5580,3,85.89605689048767,,,,,,,,0,97.93906810035843,91.20071684587813,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,SYN,2,MNISTM,1,requested_domain,True,1860,5580,3,57.40143656730652,,,,,,,,0,31.881720430107528,93.81720430107526,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,SYN,2,SYN,2,requested_domain,True,1860,5580,3,98.11828136444092,,,,,,,,0,100.0,94.89247311827957,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,SYN,2,Identity,-1,identity,True,1860,5580,3,98.11828136444092,20.69621467590332,0.8855060338973999,0.061445750296115875,0.01173519715666771,,,,0,100.0,94.89247311827957,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,SYN,2,USPS,3,requested_domain,True,1860,5580,3,53.136199712753296,,,,,,,,0,84.19354838709677,87.07885304659499,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,USPS,3,MNIST,0,requested_domain,True,1860,5580,3,98.15412163734436,,,,,,,,0,100.0,97.36559139784946,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,USPS,3,MNISTM,1,requested_domain,True,1860,5580,3,86.27240061759949,,,,,,,,0,66.415770609319,96.25448028673836,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,USPS,3,SYN,2,requested_domain,True,1860,5580,3,90.16128778457642,,,,,,,,0,100.0,94.74910394265233,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,USPS,3,USPS,3,requested_domain,True,1860,5580,3,98.11828136444092,,,,,,,,0,99.87455197132617,97.70609318996416,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MASCN,4896,10,USPS,3,Identity,-1,identity,True,1860,5580,3,98.11828136444092,15.601544380187988,0.7712901830673218,0.03239588811993599,0.030469095334410667,,,,0,99.87455197132617,97.70609318996416,1.59375
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNIST,0,MNIST,0,requested_domain,True,1860,5580,3,99.42652583122253,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNIST,0,Identity,-1,identity,True,1860,5580,3,99.42652583122253,26.15974235534668,0.9575412273406982,0.006680741440504789,0.00269894627854228,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNIST,0,MNISTM,1,requested_domain,True,1860,5580,3,98.22580814361572,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNIST,0,SYN,2,requested_domain,True,1860,5580,3,57.83154368400574,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNIST,0,USPS,3,requested_domain,True,1860,5580,3,80.9319019317627,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNISTM,1,MNIST,0,requested_domain,True,1860,5580,3,49.5340496301651,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNISTM,1,MNISTM,1,requested_domain,True,1860,5580,3,82.75985717773438,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNISTM,1,Identity,-1,identity,True,1860,5580,3,82.75985717773438,15.215791702270508,0.5183112025260925,0.1738421767950058,0.045956701040267944,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNISTM,1,SYN,2,requested_domain,True,1860,5580,3,50.68100094795227,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,MNISTM,1,USPS,3,requested_domain,True,1860,5580,3,26.021504402160645,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,SYN,2,MNIST,0,requested_domain,True,1860,5580,3,38.548386096954346,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,SYN,2,MNISTM,1,requested_domain,True,1860,5580,3,54.01433706283569,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,SYN,2,SYN,2,requested_domain,True,1860,5580,3,97.70609140396118,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,SYN,2,Identity,-1,identity,True,1860,5580,3,97.70609140396118,20.623937606811523,0.8901653289794922,0.07352320104837418,0.013121223077178001,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,SYN,2,USPS,3,requested_domain,True,1860,5580,3,36.50537729263306,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,USPS,3,MNIST,0,requested_domain,True,1860,5580,3,95.10752558708191,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,USPS,3,MNISTM,1,requested_domain,True,1860,5580,3,83.31541419029236,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,USPS,3,SYN,2,requested_domain,True,1860,5580,3,87.92114853858948,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,USPS,3,USPS,3,requested_domain,True,1860,5580,3,95.69892287254333,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,MDAN,928,10,USPS,3,Identity,-1,identity,True,1860,5580,3,95.69892287254333,16.448543548583984,0.7959461212158203,0.037059932947158813,0.023713281378149986,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNIST,0,MNIST,0,requested_domain,False,1860,5580,3,99.44444298744202,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNIST,0,Identity,-1,identity,True,1860,5580,3,99.44444298744202,34.437679290771484,0.9935484528541565,0.0008970408234745264,0.0003993459395132959,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNIST,0,MNISTM,1,requested_domain,True,1860,5580,3,97.20430374145508,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNIST,0,SYN,2,requested_domain,True,1860,5580,3,75.25089383125305,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNIST,0,USPS,3,requested_domain,True,1860,5580,3,72.45519757270813,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNISTM,1,MNIST,0,requested_domain,True,1860,5580,3,69.91039514541626,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNISTM,1,MNISTM,1,requested_domain,False,1860,5580,3,96.46953344345093,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNISTM,1,Identity,-1,identity,True,1860,5580,3,96.46953344345093,27.6402587890625,0.8970131874084473,0.009538720361888409,0.002423023572191596,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNISTM,1,SYN,2,requested_domain,True,1860,5580,3,59.76702570915222,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,MNISTM,1,USPS,3,requested_domain,True,1860,5580,3,18.118280172348022,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,SYN,2,MNIST,0,requested_domain,True,1860,5580,3,41.792115569114685,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,SYN,2,MNISTM,1,requested_domain,True,1860,5580,3,50.0537633895874,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,SYN,2,SYN,2,requested_domain,False,1860,5580,3,98.94264936447144,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,SYN,2,Identity,-1,identity,True,1860,5580,3,98.94264936447144,31.55112075805664,0.9785038232803345,0.00696009024977684,0.0008093858486972749,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,SYN,2,USPS,3,requested_domain,True,1860,5580,3,36.73835098743439,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,USPS,3,MNIST,0,requested_domain,True,1860,5580,3,80.68100214004517,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,USPS,3,MNISTM,1,requested_domain,True,1860,5580,3,20.3584223985672,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,USPS,3,SYN,2,requested_domain,True,1860,5580,3,64.76702690124512,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,USPS,3,USPS,3,requested_domain,False,1860,5580,3,97.27598428726196,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,CycleGAN (DA),928,10,USPS,3,Identity,-1,identity,True,1860,5580,3,97.27598428726196,19.190500259399414,0.8722013235092163,0.024134941399097443,0.013926972635090351,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNIST,0,MNIST,0,requested_domain,False,1860,5580,3,99.44444298744202,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNIST,0,Identity,-1,identity,True,1860,5580,3,99.44444298744202,34.437679290771484,0.9935484528541565,0.0008970409398898482,0.00039934591040946543,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNIST,0,MNISTM,1,requested_domain,True,1860,5580,3,98.70967864990234,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNIST,0,SYN,2,requested_domain,True,1860,5580,3,91.52329564094543,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNIST,0,USPS,3,requested_domain,True,1860,5580,3,82.67025351524353,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNISTM,1,MNIST,0,requested_domain,True,1860,5580,3,27.956989407539368,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNISTM,1,MNISTM,1,requested_domain,False,1860,5580,3,96.46953344345093,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNISTM,1,Identity,-1,identity,True,1860,5580,3,96.46953344345093,27.6402587890625,0.8970131874084473,0.00953871849924326,0.0024230233393609524,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNISTM,1,SYN,2,requested_domain,True,1860,5580,3,53.63799333572388,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,MNISTM,1,USPS,3,requested_domain,True,1860,5580,3,13.673834502696991,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,SYN,2,MNIST,0,requested_domain,True,1860,5580,3,32.58064389228821,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,SYN,2,MNISTM,1,requested_domain,True,1860,5580,3,45.05376219749451,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,SYN,2,SYN,2,requested_domain,False,1860,5580,3,98.94264936447144,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,SYN,2,Identity,-1,identity,True,1860,5580,3,98.94264936447144,31.55112075805664,0.9785036444664001,0.006960089318454266,0.0008093858486972749,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,SYN,2,USPS,3,requested_domain,True,1860,5580,3,20.716845989227295,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,USPS,3,MNIST,0,requested_domain,True,1860,5580,3,96.32616639137268,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,USPS,3,MNISTM,1,requested_domain,True,1860,5580,3,74.76702332496643,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,USPS,3,SYN,2,requested_domain,True,1860,5580,3,90.7706081867218,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,USPS,3,USPS,3,requested_domain,False,1860,5580,3,97.27598428726196,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (no DA),928,10,USPS,3,Identity,-1,identity,True,1860,5580,3,97.27598428726196,19.190500259399414,0.8722013235092163,0.02413494698703289,0.013926972635090351,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (Retrained),928,10,MNIST,0,MNIST,0,native_target_reference,True,1860,5580,3,99.44444298744202,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (Retrained),928,10,MNIST,0,Identity,-1,identity,True,1860,5580,3,99.44444298744202,34.437679290771484,0.9935484528541565,0.0008970408234745264,0.00039934591040946543,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (Retrained),928,10,MNISTM,1,MNISTM,1,native_target_reference,True,1860,5580,3,96.46953344345093,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (Retrained),928,10,MNISTM,1,Identity,-1,identity,True,1860,5580,3,96.46953344345093,27.6402587890625,0.8970130681991577,0.009538720361888409,0.0024230233393609524,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (Retrained),928,10,SYN,2,SYN,2,native_target_reference,True,1860,5580,3,98.94264936447144,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (Retrained),928,10,SYN,2,Identity,-1,identity,True,1860,5580,3,98.94264936447144,31.55112075805664,0.9785037040710449,0.006960089318454266,0.0008093858486972749,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (Retrained),928,10,USPS,3,USPS,3,native_target_reference,True,1860,5580,3,97.27598428726196,,,,,,,,0,,,0.3020833333333333
+paper_reproduction,final,0.6,legacy,legacy_nominal,True,DeepJSCC-V (Retrained),928,10,USPS,3,Identity,-1,identity,True,1860,5580,3,97.27598428726196,19.190500259399414,0.8722013235092163,0.024134941399097443,0.013926972635090351,,,,0,,,0.3020833333333333

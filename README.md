@@ -21,6 +21,49 @@ Both components support **multi-domain settings in a unified and scalable manner
 4-digit Datasets
 https://drive.google.com/drive/folders/1joqfCtRxitmrTZao49smzVnLT_6FSNRQ?usp=sharing
 
+---
+
+
+## 📂 Implementations and Experimental Results
+
+We provide training and evaluation codes, pretrained models, and quantitative and qualitative results for the following experiments:
+
+- **[Four Digits](./four_digits)**  
+  MASCN implementation and performance comparisons on the Four Digits dataset.
+
+- **[CelebA](./celeba)**  
+  MASCN implementation and multidomain semantic image communication on the CelebA dataset.
+
+- **[Sionna – Four Digits](./sionna_four_digits)**  
+  Sionna-based semantic communications with constellation sizes from 4 to 256.
+
+- **[Sionna – CelebA](./sionna_celeba)**  
+  Sionna-based semantic communications with constellation sizes from 16 to 256.
+
+- **[Ablation Studies](./ablations)**  
+  Additional experiments on training objectives, adaptive compression ratios, constellation design, and physical-layer configurations.
+
+## 📡 Sionna-based Extensions
+
+We extend our MA-DeepSC framework using [Sionna](https://github.com/NVlabs/sionna), an open-source library for physical-layer research.
+
+Building upon the [Sionna End-to-End Autoencoder tutorial](https://nvlabs.github.io/sionna/phy/tutorials/notebooks/Autoencoder.html), we integrate multidomain adaptive semantic coding with learnable constellations and neural demappers.
+
+Our implementations support:
+
+- End-to-end joint optimization of semantic coding and physical-layer modules.
+- Learnable constellations with various modulation orders.
+- Neural and APP-based soft demapping.
+- Adaptive compression ratios and channel conditions.
+- Image reconstruction and domain adaptation.
+
+## 🤗 Pretrained Models
+
+Pretrained model weights for MA-DeepSC and its Sionna-based extensions are provided through Hugging Face.
+
+👉 [MA-DeepSC Pretrained Models](https://huggingface.co/sclee0724/MA-DeepSC)
+
+The model repository includes pretrained weights for Four Digits, CelebA, Sionna-based implementations, and ablation studies.
 
 ---
 
@@ -43,6 +86,11 @@ Our work is inspired by and partially built upon the following public repositori
 - [4] Deep Learning-Enabled Semantic Communication Systems with Task-Unaware Transmitter and Dynamic Data 
   Zhang et al., *IEEE JSAC 2022*  
   👉 https://github.com/SJTU-mxtao/Semantic-Communication-Systems
+  
+- [5] Sionna (Physical-layer communication simulations):
+  - Sionna: An Open-Source Library for Next-Generation
+  👉 https://github.com/NVlabs/sionna
+  👉 [End-to-End Autoencoder Tutorial] https://nvlabs.github.io/sionna/phy/tutorials/notebooks/Autoencoder.html
 
 ---
 

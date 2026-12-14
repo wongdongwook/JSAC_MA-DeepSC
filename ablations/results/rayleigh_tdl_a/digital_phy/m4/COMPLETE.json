@@ -1,0 +1,9 @@
+{
+  "trained_steps": 30000,
+  "selected_step": 10000,
+  "m": 4,
+  "k": 768,
+  "n": 1536,
+  "test_blocks_per_snr": 2048,
+  "note": "Random-bit tutorial-inspired independent PHY. Uncoded BCE train; LDPC evaluation only."
+}

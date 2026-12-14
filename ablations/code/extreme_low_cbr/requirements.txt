@@ -1,0 +1,7 @@
+# Keep CUDA-compatible torch and torchvision from the existing H200 environment.
+numpy
+pandas
+matplotlib
+Pillow
+tqdm
+lpips==0.1.4

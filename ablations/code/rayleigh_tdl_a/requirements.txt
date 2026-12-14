@@ -1,0 +1,7 @@
+sionna-no-rt==2.2.0
+numpy
+pandas
+matplotlib
+Pillow
+tqdm
+lpips==0.1.4

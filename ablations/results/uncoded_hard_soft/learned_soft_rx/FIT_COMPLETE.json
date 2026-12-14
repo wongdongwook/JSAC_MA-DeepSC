@@ -1,0 +1,9 @@
+{
+  "trained_steps": 3000,
+  "selected_step": 1000,
+  "score": 1.6732188628877194,
+  "reason": "validation_patience",
+  "source_g": 280000,
+  "selection": "validation only; step 0 eligible",
+  "note": "No full encoder/PHY retraining. Gate is digital zero-shot non-degradation, not matching analog AWGN."
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research code, cite the original IEEE JSAC paper. This is a draft, not a release."
+title: "Multidomain Adaptive Semantic Communications"
+authors:
+  - family-names: Won
+    given-names: Dongwook
+  - family-names: Do
+    given-names: Quang Tuan
+  - family-names: Win
+    given-names: Thwe Thwe
+  - family-names: Lee
+    given-names: Donghyun
+  - family-names: Oh
+    given-names: Junsuk
+  - family-names: Cho
+    given-names: Sungrae
+doi: 10.1109/JSAC.2025.3559127
+repository-code: https://github.com/wongdongwook/JSAC_MA-DeepSC
