@@ -23,29 +23,47 @@ https://drive.google.com/drive/folders/1joqfCtRxitmrTZao49smzVnLT_6FSNRQ?usp=sha
 
 ---
 
-## Reproduction and Extended Experiments
 
-In addition to the original implementation, this repository provides reproduction codes and extended experiments for multidomain adaptive semantic communications.
+## 📂 Implementations and Experimental Results
 
-| Experiment | Description |
-|---|---|
-| [Four Digits](./four_digits) | Fixed-CR MASCN reproduction and baseline comparisons |
-| [CelebA](./celeba) | MASCN reproduction and improved training strategies |
-| [Sionna – Four Digits](./sionna_four_digits) | Finite-alphabet semantic communications with constellation sizes from 4 to 256 |
-| [Sionna – CelebA](./sionna_celeba) | Finite-alphabet semantic communications with constellation sizes from 16 to 256 |
-| [Ablation Studies](./ablations) | Additional experiments on training objectives, variable compression ratios, and physical-layer configurations |
+We provide training and evaluation codes, pretrained models, and quantitative and qualitative results for the following experiments:
 
-## Sionna-based Extensions
+- **[Four Digits](./four_digits)**  
+  MASCN implementation and performance comparisons on the Four Digits dataset.
 
-We extend MA-DeepSC using [Sionna](https://github.com/NVlabs/sionna), an open-source library for communication system simulations.
+- **[CelebA](./celeba)**  
+  MASCN implementation and multidomain semantic image communication on the CelebA dataset.
 
-Inspired by the [Sionna End-to-End Autoencoder tutorial](https://nvlabs.github.io/sionna/phy/tutorials/notebooks/Autoencoder.html), these extensions investigate finite-alphabet semantic communications with learnable constellations, neural demappers, and APP-based soft demapping.
+- **[Sionna – Four Digits](./sionna_four_digits)**  
+  Sionna-based semantic communications with constellation sizes from 4 to 256.
 
-The Sionna-based experiments are post-publication extensions of the original work.
+- **[Sionna – CelebA](./sionna_celeba)**  
+  Sionna-based semantic communications with constellation sizes from 16 to 256.
 
-## Pretrained Models
+- **[Ablation Studies](./ablations)**  
+  Additional experiments on training objectives, adaptive compression ratios, constellation design, and physical-layer configurations.
 
-Pretrained model weights will be released through Hugging Face, together with model configurations and evaluation instructions.
+## 📡 Sionna-based Extensions
+
+We extend our MA-DeepSC framework using [Sionna](https://github.com/NVlabs/sionna), an open-source library for physical-layer research.
+
+Building upon the [Sionna End-to-End Autoencoder tutorial](https://nvlabs.github.io/sionna/phy/tutorials/notebooks/Autoencoder.html), we integrate multidomain adaptive semantic coding with learnable constellations and neural demappers.
+
+Our implementations support:
+
+- End-to-end joint optimization of semantic coding and physical-layer modules.
+- Learnable constellations with various modulation orders.
+- Neural and APP-based soft demapping.
+- Adaptive compression ratios and channel conditions.
+- Image reconstruction and domain adaptation.
+
+## 🤗 Pretrained Models
+
+Pretrained model weights for MA-DeepSC and its Sionna-based extensions are provided through Hugging Face.
+
+👉 [MA-DeepSC Pretrained Models](https://huggingface.co/YOUR_USERNAME/MA-DeepSC)
+
+The model repository includes pretrained weights for Four Digits, CelebA, Sionna-based implementations, and ablation studies.
 
 ---
 
@@ -68,6 +86,11 @@ Our work is inspired by and partially built upon the following public repositori
 - [4] Deep Learning-Enabled Semantic Communication Systems with Task-Unaware Transmitter and Dynamic Data 
   Zhang et al., *IEEE JSAC 2022*  
   👉 https://github.com/SJTU-mxtao/Semantic-Communication-Systems
+  
+- [5] Sionna (Physical-layer communication simulations):
+  - Sionna: An Open-Source Library for Next-Generation
+  👉 https://github.com/NVlabs/sionna
+  👉 [End-to-End Autoencoder Tutorial] https://nvlabs.github.io/sionna/phy/tutorials/notebooks/Autoencoder.html
 
 ---
 
