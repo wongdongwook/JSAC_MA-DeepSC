@@ -87,10 +87,10 @@ Our work is inspired by and partially built upon the following public repositori
   Zhang et al., *IEEE JSAC 2022*  
   👉 https://github.com/SJTU-mxtao/Semantic-Communication-Systems
   
-- [5] Sionna (Physical-layer communication simulations):
-  - Sionna: An Open-Source Library for Next-Generation
-  👉 https://github.com/NVlabs/sionna
-  👉 [End-to-End Autoencoder Tutorial] https://nvlabs.github.io/sionna/phy/tutorials/notebooks/Autoencoder.html
+- [5] Sionna: An Open-Source Library for Next-Generation Physical Layer Research\
+  👉 https://github.com/NVlabs/sionna\
+  👉 [End-to-End Autoencoder Tutorial](https://nvlabs.github.io/sionna/phy/tutorials/notebooks/Autoencoder.html)
+
 
 ---
 

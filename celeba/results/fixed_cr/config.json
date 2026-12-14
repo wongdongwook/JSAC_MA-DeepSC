@@ -1,0 +1,119 @@
+{
+  "arms": {
+    "01_original_joint": [
+      1.0,
+      1.0,
+      "joint",
+      "constant"
+    ],
+    "02_very_weak_joint": [
+      1.0,
+      0.05,
+      "joint",
+      "constant"
+    ],
+    "03_no_task": [
+      1.0,
+      0.0,
+      "none",
+      "constant"
+    ],
+    "04_weak_domain_no_task": [
+      0.2,
+      0.0,
+      "none",
+      "constant"
+    ],
+    "05_frozen_constant": [
+      1.0,
+      0.05,
+      "frozen",
+      "constant"
+    ],
+    "06_frozen_curriculum": [
+      1.0,
+      0.05,
+      "frozen",
+      "ramp"
+    ],
+    "07_joint_curriculum": [
+      1.0,
+      0.05,
+      "joint",
+      "ramp"
+    ]
+  },
+  "batch": 64,
+  "checkpoint_steps": 1000,
+  "classifier_batch": 128,
+  "classifier_epochs": 15,
+  "code_sha256": "d3c56ae04455efe81303d6ce91197daf992702e76f72b05b2561e757d1b32420",
+  "crs": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "curriculum": {
+    "ramp_fraction": 0.25,
+    "warmup_fraction": 0.5
+  },
+  "cycle_conv": 16,
+  "data_dir": "/home1/irteam/sclee/JSAC/datasets/CelebA",
+  "epochs": 20,
+  "eval_batch": 64,
+  "face_conv": 64,
+  "gp_weight": 10.0,
+  "gpu_cache": "auto",
+  "jscc_width": 256,
+  "keep_optimizer": false,
+  "live_per_group": 12,
+  "live_steps": [
+    100,
+    250,
+    500,
+    1000
+  ],
+  "log_steps": 100,
+  "lpips": true,
+  "lr": 0.0001,
+  "n_critic": 5,
+  "noise_seed": 7310,
+  "order": [
+    0.2,
+    0.7,
+    0.1,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.8,
+    0.9
+  ],
+  "output_dir": "/home1/irteam/sclee/JSAC/runs/celeba_h200_fullrate_bs64",
+  "precision": "fp32",
+  "primary_norm": "input_stats",
+  "profile": "full",
+  "rec_weight": 10.0,
+  "repeats": 3,
+  "seed": 20261201,
+  "snrs": [
+    3,
+    10,
+    18
+  ],
+  "source_commit": "f68a443cfe0d892586a4f71d36ad15a535b020d9",
+  "split_seed": 1234,
+  "test_seed": 20261126,
+  "test_size": 2000,
+  "tf32": true,
+  "val_size": 2000,
+  "validation_seed": 8711,
+  "version": "fullrate-v1.0",
+  "workers": 8
+}
