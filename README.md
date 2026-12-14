@@ -61,7 +61,7 @@ Our implementations support:
 
 Pretrained model weights for MA-DeepSC and its Sionna-based extensions are provided through Hugging Face.
 
-👉 [MA-DeepSC Pretrained Models](https://huggingface.co/YOUR_USERNAME/MA-DeepSC)
+👉 [MA-DeepSC Pretrained Models](https://huggingface.co/sclee0724/MA-DeepSC)
 
 The model repository includes pretrained weights for Four Digits, CelebA, Sionna-based implementations, and ablation studies.
 
